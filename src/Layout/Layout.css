@@ -1,0 +1,118 @@
+/* Layout */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 240px;
+  background: #16181e;
+  color: white;
+  transition: width 0.3s ease;
+  padding: 16px;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* Header inside sidebar */
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Toggle button */
+.toggle-btn {
+  position: absolute;
+  right: -40px;
+  top: 40px;
+  background: #111827;
+  border: none;
+  color: white;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin: 6px 0;
+}
+
+.menu-item,
+.dropdown-btn {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.menu-item:hover,
+.dropdown-btn:hover {
+  background: #1f2937;
+}
+
+/* Submenu */
+.submenu {
+  padding-left: 16px;
+}
+
+/* Hide label when collapsed */
+.sidebar.collapsed .menu-item span,
+.sidebar.collapsed .dropdown-btn span {
+  display: none;
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  height: 60px;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Menu button */
+.menu-btn {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  padding: 8px;
+  overflow-y: auto;
+}
